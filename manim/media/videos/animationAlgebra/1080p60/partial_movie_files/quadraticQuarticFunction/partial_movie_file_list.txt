@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/rishinalem/Maning Implementation/manim/media/videos/animationAlgebra/1080p60/partial_movie_files/quadraticQuarticFunction/3977891868_826762839_223132457.mp4'
+file 'file:/Users/rishinalem/Maning Implementation/manim/media/videos/animationAlgebra/1080p60/partial_movie_files/quadraticQuarticFunction/2852726489_3890345977_4239780702.mp4'
+file 'file:/Users/rishinalem/Maning Implementation/manim/media/videos/animationAlgebra/1080p60/partial_movie_files/quadraticQuarticFunction/2852726489_290210302_2385828736.mp4'
+file 'file:/Users/rishinalem/Maning Implementation/manim/media/videos/animationAlgebra/1080p60/partial_movie_files/quadraticQuarticFunction/2852726489_3890345977_1042089038.mp4'
